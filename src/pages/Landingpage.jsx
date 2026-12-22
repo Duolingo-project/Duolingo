@@ -3,6 +3,8 @@ import Logo from '../assets/Logo.svg'
 import LoginBtn from '../Components/LoginBtn'
 import GetStartedBtn from '../Components/GetStartedBtn'
 import { Link } from 'react-router-dom'
+import MasterITSkills from './MasterITSkills'
+import Woman from '../assets/Woman.svg'
 
 const Landingpage = () => {
     return (
@@ -39,6 +41,13 @@ const Landingpage = () => {
                             </Link>
                         </div>
                     </nav>
+                </div>
+                <div className='w-full border-1 border-gray-300 mt-[20px]'></div>
+                <div className="container mx-auto max-w-full w-[85%] mt-[85px]">
+                    <div className='flex items-center justify-between'>
+                        <MasterITSkills />
+                        <img src={Woman} alt="" />
+                    </div>
                 </div>
             </header>
         </div>
