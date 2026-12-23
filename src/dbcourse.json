@@ -1,0 +1,52 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "category": "Frontend",
+      "lessons": 20,
+      "status": "Mastered",
+      "progress": 100,
+      "buttonText": "Review Track"
+    },
+    {
+      "id": 2,
+      "category": "Frontend",
+      "lessons": 30,
+      "status": "In Progress",
+      "progress": 65,
+      "buttonText": "Continue Track"
+    },
+    {
+      "id": 3,
+      "category": "Frontend",
+      "lessons": 25,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Start Track"
+    },
+    {
+      "id": 4,
+      "category": "Frontend",
+      "lessons": 15,
+      "status": "In Progress",
+      "progress": 40,
+      "buttonText": "Continue Track"
+    },
+    {
+      "id": 5,
+      "category": "Backend",
+      "lessons": 28,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Start Track"
+    },
+    {
+      "id": 6,
+      "category": "Backend",
+      "lessons": 18,
+      "status": "Mastered",
+      "progress": 100,
+      "buttonText": "Review Track"
+    }
+  ]
+}
