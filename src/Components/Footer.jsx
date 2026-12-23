@@ -69,17 +69,17 @@ const Footer = () => {
                                 Platform
                             </li>
                             <li className='text-[#3F4A36] text-[16px] font-[600]'>
-                                <a href="#">
+                                <a href="/dashboard">
                                     Student Dashboard
                                 </a>
                             </li>
                             <li className='text-[#3F4A36] text-[16px] font-[600]'>
-                                <a href="#">
-                                    Student Dashboard
+                                <a href="/leaderboard">
+                                    Leaderboard
                                 </a>
                             </li>
                             <li className='text-[#3F4A36] text-[16px] font-[600]'>
-                                <a href="#">
+                                <a href="/profile">
                                     Learner Profile
                                 </a>
                             </li>
