@@ -15,7 +15,7 @@ const PopularPrograms = () => {
         <>
             <div className='flex items-center flex-wrap justify-between gap-[20px]'>
                 {/* Card-1 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={Html} alt="" />
                         <ul>
@@ -33,7 +33,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-2 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={Css} alt="" />
                         <ul>
@@ -51,7 +51,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-3 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={JavaScript} alt="" />
                         <ul>
@@ -69,7 +69,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-4 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={ReactRasm} alt="" />
                         <ul>
@@ -87,7 +87,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-5 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={Python} alt="" />
                         <ul>
@@ -105,7 +105,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-6 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={TypeScript} alt="" />
                         <ul>
@@ -123,7 +123,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-7 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={Nodejs} alt="" />
                         <ul>
@@ -141,7 +141,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-8 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={Github} alt="" />
                         <ul>
@@ -159,7 +159,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-9 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={SQL} alt="" />
                         <ul>
@@ -177,7 +177,7 @@ const PopularPrograms = () => {
                     </p>
                 </div>
                 {/* Card-10 */}
-                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer'>
+                <div className='w-[252px] bg-white rounded-[16px] border-1 border-gray-600 shadow-md shadow-gray-600 p-[20px] flex items-start flex-col gap-[15px] transition-all duration-300 ease-in-out hover:-translate-y-2 cursor-pointer active:scale-95'>
                     <div className='flex items-center gap-[12px]'>
                         <img src={UIdesign} alt="" />
                         <ul>
