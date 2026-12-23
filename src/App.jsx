@@ -18,6 +18,7 @@ const App = () => {
         <Route path='/Courses' element={<Courses />}></Route>
         <Route path='/Leaderboard' element={<Leaderboard />}></Route>
         <Route path='/Profile' element={<Profile />}></Route>
+        {/* <Route path='/Settings' element={<Settings />}></Route> */}
          <Route path="/" element={<Landingpage />} />
 
         <Route path="/signin" element={<SignIn />} />

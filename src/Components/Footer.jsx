@@ -1,4 +1,5 @@
 import React from 'react'
+import react from 'react'
 import Logo from '../assets/Logo.svg'
 
 const Footer = () => {
