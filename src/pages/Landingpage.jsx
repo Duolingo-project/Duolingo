@@ -14,49 +14,47 @@ import Footer from '../Components/Footer'
 const Landingpage = () => {
     return (
         <>
-            <>
-                <div className='sticky top-0 z-50 bg-white pt-[15px]'>
-                    <div className="container mx-auto max-w-full w-[90%]">
-                        <nav className='flex items-center justify-between'>
-                            <ul>
-                                <li>
-                                    <img src={Logo} alt="" />
-                                </li>
-                            </ul>
-                            <ul className='flex items-center gap-[32px]'>
-                                <li>
-                                    <a className='font-[600]' href="#PopularIT">
-                                        Courses
-                                    </a>
-                                </li>
-                                <li>
-                                    <a className='font-[600]' href="#RealCode">
-                                        How It Works
-                                    </a>
-                                </li>
-                                <li>
-                                    <a className='font-[600]' href="#HeaderPart">
-                                        Career Tracks
-                                    </a>
-                                </li>
-                            </ul>
-                            <div className='flex items-center gap-[12px]'>
-                                <LoginBtn />
-                                <Link to="/Login">
-                                    <GetStartedBtn />
-                                </Link>
-                            </div>
-                        </nav>
-                    </div>
-                    <div className='w-full border-1 border-gray-300 mt-[20px]'></div>
+            <div className='sticky top-0 z-50 bg-white pt-[15px]'>
+                <div className="container mx-auto max-w-full w-[90%]">
+                    <nav className='flex items-center justify-between'>
+                        <ul>
+                            <li>
+                                <img src={Logo} alt="" />
+                            </li>
+                        </ul>
+                        <ul className='flex items-center gap-[32px]'>
+                            <li>
+                                <a className='font-[600]' href="#PopularIT">
+                                    Courses
+                                </a>
+                            </li>
+                            <li>
+                                <a className='font-[600]' href="#RealCode">
+                                    How It Works
+                                </a>
+                            </li>
+                            <li>
+                                <a className='font-[600]' href="#HeaderPart">
+                                    Career Tracks
+                                </a>
+                            </li>
+                        </ul>
+                        <div className='flex items-center gap-[12px]'>
+                            <LoginBtn />
+                            <Link to="/Login">
+                                <GetStartedBtn />
+                            </Link>
+                        </div>
+                    </nav>
                 </div>
-                <header id='HeaderPart' className="container mx-auto max-w-full w-[90%] mt-[85px]">
-                    <div className='flex items-center justify-between'>
-                        <MasterITSkills />
-                        <img src={Woman} alt="" />
-                    </div>
-                </header>
-            </>
+                <div className='w-full border-1 border-gray-300 mt-[20px]'></div>
+            </div>
+            <header id='HeaderPart' className="container mx-auto max-w-full w-[90%] mt-[85px]">
+                <div className='flex items-center justify-between'>
+                    <MasterITSkills />
+                    <img src={Woman} alt="" />
+                </div>
+            </header>
             <main>
                 <section id='PopularIT' className='bg-[#F7FAF5] py-[80px] border-1 border-[#D5DFCE] mt-[80px]'>
                     <div className="container mx-auto max-w-full w-[90%]">

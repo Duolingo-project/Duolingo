@@ -6,7 +6,7 @@ import Learn from './pages/Learn'
 import Courses from './pages/Courses'
 import Leaderboard from './pages/Leaderboard'
 import Profile from './pages/Profile'
-import Settings from './pages/Settings'
+// import Settings from './pages/Settings'
 
 const App = () => {
   return (
@@ -18,7 +18,7 @@ const App = () => {
         <Route path='/Courses' element={<Courses />}></Route>
         <Route path='/Leaderboard' element={<Leaderboard />}></Route>
         <Route path='/Profile' element={<Profile />}></Route>
-        <Route path='/Settings' element={<Settings />}></Route>
+        {/* <Route path='/Settings' element={<Settings />}></Route> */}
       </Routes>
     </>
   )
