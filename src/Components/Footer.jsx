@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-import React from 'react'
+import react from 'react'
 import Logo from '../assets/Logo.svg'
 
 const Footer = () => {
@@ -110,14 +109,3 @@ const Footer = () => {
 }
 
 export default Footer
-=======
-import React from "react";
-
-export default function Footer() {
-  return (
-    <footer className="w-full py-6 text-center text-xs text-slate-400">
-      © 2026 CodeLeap Inc.
-    </footer>
-  );
-}
->>>>>>> 6aa4a0782c93b7089cd78f13cf1aa800ffd7b885

@@ -1,4 +1,6 @@
+
 import React from 'react'
+import Saidbar from '../Components/Saidbar.jsx'
 
 const students = [
   { id: 1, name: 'Maya Kim', xp: 2840 },
@@ -11,10 +13,11 @@ const students = [
 
 const Leaderboard = () => {
   return (
-    <div className="min-h-screen bg-[#F5F7FF] text-gray-800"> 
+    <div className="min-h-screen bg-[#F5F7FF] flex text-gray-800">
 
-      
-      <main className="flex-1 p-4 md:p-8">
+      <Saidbar />
+
+      <main className="flex-1 min-w-0 p-4 md:p-8">
 
         <div className="mb-6">
           <h1 className="text-3xl font-bold">Leaderboard</h1>
