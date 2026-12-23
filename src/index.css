@@ -1,3 +1,21 @@
 @import "tailwindcss";
-@plugin "daisyui";
+/* Dizayn faqat light uchun chizilgan. daisyUI default'da tizim Dark rejimida
+   dark temaga o'tadi va sahifa yarmi qora, yarmi oq bo'lib qoladi — shuning uchun faqat light. */
+@plugin "daisyui" {
+  themes: light --default;
+}
 
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  pointer-events: none;
+}
