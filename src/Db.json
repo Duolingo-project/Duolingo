@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "alex.rivera@codeleap.dev",
+      "password": "123"
+    },
+    {
+      "id": "2",
+      "email": "kamola.yusupova@codeleap.dev",
+      "password": "123"
+    }
+  ]
+}
