@@ -1,12 +1,14 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import CourseHeader from '../Components/CourseHeader'
 import CourseCategory from '../Components/CourseCategory'
 import CourseCard from '../Components/CourseCard'
+import Saidbar from '../Components/Saidbar'
 
 const Courses = () => {
   const [courses, setCourses] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+  const [activeCategory, setActiveCategory] = useState('All')
 
   useEffect(() => {
     fetch('/src/dbcourse.json')
@@ -22,21 +24,30 @@ const Courses = () => {
   }, [])
 
   return (
-    <div className='min-h-screen w-full px-[5%] bg-white flex flex-col gap-7 p-7'>
-      <CourseHeader />
+    <div className='flex gap-7  ' >
+      <Saidbar />
+      <div className='flex flex-col gap-7' >
+        <br />
+        <CourseHeader />
 
-      <CourseCategory />
+        <CourseCategory
+          activeCategory={activeCategory}
+          onCategoryChange={setActiveCategory}
+        />
 
-      {error && <p className='text-red-600'>{error}</p>}
-      {loading ? (
-        <p>Loading courses...</p>
-      ) : (
-        <div className='flex flex-wrap gap-10  items-center '>
-          {courses.map((course) => (
-            <CourseCard key={course.id} course={course} />
-          ))}
-        </div>
-      )}
+        {error && <p className='text-red-600'>{error}</p>}
+        {loading ? (
+          <p>Loading courses...</p>
+        ) : (
+          <div className='flex flex-wrap gap-10  items-center '>
+            {courses
+              .filter((course) => activeCategory === 'All' || course.category === activeCategory)
+              .map((course) => (
+              <CourseCard key={course.id} course={course} />
+              ))}
+          </div>
+        )}
+      </div>
     </div>
   )
 }
