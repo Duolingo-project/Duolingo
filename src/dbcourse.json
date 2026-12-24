@@ -1,0 +1,114 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Python",
+      "category": "Backend & Data",
+      "description": "Functions, data structures, comprehensions, and automation scripts.",
+      "level": "Active",
+      "lessons": 20,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Open Syllabus"
+    },
+    {
+      "id": 2,
+      "title": "React.js",
+      "category": "Frontend",
+      "description": "Components, props, hooks, and modern single-page state management.",
+      "level": "In Progress",
+      "lessons": 30,
+      "status": "In Progress",
+      "progress": 65,
+      "buttonText": "Continue Track"
+    },
+    {
+      "id": 3,
+      "title": "JavaScript",
+      "category": "Frontend",
+      "description": "Closures, DOM manipulation, promises, and ES6+ interactive logic.",
+      "level": "Beginner",
+      "lessons": 25,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Start Track"
+    },
+    {
+      "id": 4,
+      "title": "TypeScript",
+      "category": "Frontend",
+      "description": "Type inference, generics, interfaces, and safe API interactions.",
+      "level": "Intermediate",
+      "lessons": 15,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Start Track"
+    },
+    {
+      "id": 5,
+      "title": "Node.js",
+      "category": "Backend & Data",
+      "description": "Event loop, REST APIs, middleware, and server-side JavaScript.",
+      "level": "Intermediate",
+      "lessons": 28,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Start Track"
+    },
+    {
+      "id": 6,
+      "title": "SQL",
+      "category": "Backend & Data",
+      "description": "SELECT queries, joins, GROUP BY, subqueries, and relational schemas.",
+      "level": "In Progress",
+      "lessons": 18,
+      "status": "In Progress",
+      "progress": 40,
+      "buttonText": "Continue Track"
+    },
+    {
+      "id": 7,
+      "title": "HTML",
+      "category": "Frontend",
+      "description": "Semantic elements, forms, tables, and accessible document structure.",
+      "level": "Mastered",
+      "lessons": 20,
+      "status": "Mastered",
+      "progress": 100,
+      "buttonText": "Review Track"
+    },
+    {
+      "id": 8,
+      "title": "CSS",
+      "category": "Frontend",
+      "description": "Flexbox, CSS Grid, custom properties, and responsive layouts.",
+      "level": "Mastered",
+      "lessons": 22,
+      "status": "Mastered",
+      "progress": 100,
+      "buttonText": "Review Track"
+    },
+    {
+      "id": 9,
+      "title": "Git & GitHub",
+      "category": "Tools & UX",
+      "description": "Commits, branching, pull requests, and resolving merge conflicts.",
+      "level": "Mastered",
+      "lessons": 16,
+      "status": "Mastered",
+      "progress": 100,
+      "buttonText": "Review Track"
+    },
+    {
+      "id": 10,
+      "title": "UI/UX Design",
+      "category": "Tools & UX",
+      "description": "Visual hierarchy, wireframing, design systems, and usability testing.",
+      "level": "Beginner",
+      "lessons": 12,
+      "status": "Active",
+      "progress": 0,
+      "buttonText": "Start Track"
+    }
+  ]
+}
