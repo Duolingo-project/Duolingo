@@ -28,9 +28,6 @@ export default function Sidebar({ user, profile, onLogout }) {
           <Link to="/dashboard" className={navClass("/dashboard")}>
             Learn
           </Link>
-          <Link to="/practice" className={navClass("/practice")}>
-            Practice Lab
-          </Link>
           <Link to="/leaderboard" className={navClass("/leaderboard")}>
             Leaderboard
           </Link>
