@@ -1,11 +1,14 @@
+
 import { Link, useLocation } from "react-router-dom";
 
-export default function Sidebar({ user, profile, onLogout }) {
+function Sidebar({ user, profile, onLogout }) {
   const { pathname } = useLocation();
+
   const displayName =
     profile?.name ||
     user?.name ||
     (user?.email ? user.email.split("@")[0] : "Alex Rivera");
+
   const initials = displayName.slice(0, 2).toUpperCase();
   const xp = profile?.xp ?? user?.xp ?? 2450;
 
@@ -16,6 +19,7 @@ export default function Sidebar({ user, profile, onLogout }) {
 
   return (
     <aside className="w-60 shrink-0 bg-white border-r border-slate-200 p-4 flex flex-col justify-between min-h-screen">
+
       <div>
         <Link
           to="/dashboard"
@@ -24,7 +28,12 @@ export default function Sidebar({ user, profile, onLogout }) {
           <span className="w-8 h-8 rounded-md bg-lime-500 text-white font-bold flex items-center justify-center transition-all duration-200 group-hover:bg-lime-600 group-hover:scale-105 group-hover:shadow-sm">
             &gt;_
           </span>
+<<<<<<< HEAD:src/Components/Saidbar.jsx
           <span className="font-bold text-lg text-slate-900 group-hover:text-lime-700 transition-colors duration-200">
+=======
+
+          <span className="font-bold text-lg text-slate-900">
+>>>>>>> 6db04eb769a17f8a851af1bfc25ebc5f69e6ddf5:src/Components/Saidebar.jsx
             CodeLeap
           </span>
         </Link>
@@ -38,6 +47,7 @@ export default function Sidebar({ user, profile, onLogout }) {
               </span>
             )}
           </Link>
+
           <Link to="/leaderboard" className={navClass("/leaderboard")}>
             <span>Leaderboard</span>
             {pathname !== "/leaderboard" && (
@@ -46,6 +56,7 @@ export default function Sidebar({ user, profile, onLogout }) {
               </span>
             )}
           </Link>
+
           <Link to="/profile" className={navClass("/profile")}>
             <span>Profile</span>
             {pathname !== "/profile" && (
@@ -54,6 +65,7 @@ export default function Sidebar({ user, profile, onLogout }) {
               </span>
             )}
           </Link>
+
           <Link to="/courses" className={navClass("/courses")}>
             <span>All Courses</span>
             {pathname !== "/courses" && (
@@ -62,6 +74,7 @@ export default function Sidebar({ user, profile, onLogout }) {
               </span>
             )}
           </Link>
+<<<<<<< HEAD:src/Components/Saidbar.jsx
           <Link to="/game" className={navClass("/game")}>
             Game
           </Link>
@@ -72,20 +85,35 @@ export default function Sidebar({ user, profile, onLogout }) {
                 →
               </span>
             )}
+=======
+
+          <Link to="/settings" className={navClass("/settings")}>
+            Settings
+>>>>>>> 6db04eb769a17f8a851af1bfc25ebc5f69e6ddf5:src/Components/Saidebar.jsx
           </Link>
         </nav>
       </div>
 
       <div className="border-t border-slate-200 pt-4">
+<<<<<<< HEAD:src/Components/Saidbar.jsx
         <div className="flex items-center gap-2.5 mb-3 p-1.5 -mx-1.5 rounded-lg transition-colors duration-200 hover:bg-slate-50">
           <div className="w-9 h-9 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center transition-transform duration-200 hover:scale-105">
+=======
+        <div className="flex items-center gap-2.5 mb-3">
+
+          <div className="w-9 h-9 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center">
+>>>>>>> 6db04eb769a17f8a851af1bfc25ebc5f69e6ddf5:src/Components/Saidebar.jsx
             {initials}
           </div>
+
           <div className="min-w-0">
             <p className="text-sm font-semibold text-slate-900 truncate">
               {displayName}
             </p>
-            <p className="text-xs text-slate-500">Lvl 12 · {xp} XP</p>
+
+            <p className="text-xs text-slate-500">
+              Lvl 12 · {xp} XP
+            </p>
           </div>
         </div>
 
@@ -97,6 +125,13 @@ export default function Sidebar({ user, profile, onLogout }) {
           Sign Out
         </button>
       </div>
+
     </aside>
   );
+<<<<<<< HEAD:src/Components/Saidbar.jsx
 };
+=======
+}
+
+export default Sidebar;
+>>>>>>> 6db04eb769a17f8a851af1bfc25ebc5f69e6ddf5:src/Components/Saidebar.jsx

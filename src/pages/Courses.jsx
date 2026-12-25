@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import CourseHeader from '../Components/CourseHeader'
 import CourseCategory from '../Components/CourseCategory'
 import CourseCard from '../Components/CourseCard'
-import Saidbar from '../Components/Saidbar'
+import Saidbar from '../Components/Saidebar'
 
 const Courses = () => {
   const [courses, setCourses] = useState([])

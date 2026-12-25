@@ -1,6 +1,6 @@
 
 import React from 'react'
-import Saidbar from '../Components/Saidbar.jsx'
+import Saidbar from '../Components/Saidebar.jsx'
 
 const students = [
   { id: 1, name: 'Maya Kim', xp: 2840 },
