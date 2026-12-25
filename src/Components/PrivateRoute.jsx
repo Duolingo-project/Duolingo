@@ -3,8 +3,6 @@ import { Navigate } from "react-router-dom";
 import { onAuthStateChanged } from "firebase/auth";
 import { auth } from "../Firebase/Firebase";
 
-// Email/parol bilan kirish (json-server, db.json) Firebase sessiyasini yaratmaydi,
-// faqat localStorage'ga "user" yozadi — shuni ham kirgan deb hisoblaymiz.
 const hasLocalUser = () => {
   try {
     return Boolean(JSON.parse(localStorage.getItem("user") || "null"));
