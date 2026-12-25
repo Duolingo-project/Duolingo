@@ -11,6 +11,7 @@ import SignIn from "./pages/SignIn";
 import Dashboard from "./pages/Dashboard";
 import PrivateRoute from "./Components/PrivateRoute";
 import Track from "./pages/Track";
+import Game from './pages/Game'
 
 const App = () => {
   return (
@@ -25,9 +26,8 @@ const App = () => {
         <Route path='/Settings' element={<Settings />}></Route>
         <Route path="/track/:title" element={<Track />} />
          <Route path="/" element={<Landingpage />} />
-
         <Route path="/signin" element={<SignIn />} />
-
+        <Route path='/game' element={<Game/>}></Route>
         <Route path="/dashboard" element={ <PrivateRoute> <Dashboard /> </PrivateRoute> } />
       </Routes>
     </>
