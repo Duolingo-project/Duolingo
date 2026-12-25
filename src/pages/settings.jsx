@@ -1,227 +1,214 @@
+
 import { useState } from "react";
-function Settings() {
-  const [goal, setGoal] = useState("Regular");
 
-  const [preferences, setPreferences] = useState({
-    streak: true,
-    autocomplete: true,
-    sound: false,
-  });
+export default function Settings() {
+  const [goal, setGoal] = useState(50);
+  const [reminder, setReminder] = useState(true);
+  const [autocomplete, setAutocomplete] = useState(true);
+  const [sound, setSound] = useState(false);
 
-  const togglePreference = (key) => {
-    setPreferences({
-      ...preferences,
-      [key]: !preferences[key],
-    });
-  };
-
-  const saveSettings = () => {
-    localStorage.setItem("goal", goal);
-    localStorage.setItem(
-      "preferences",
-      JSON.stringify(preferences)
-    );
-
-    alert("Settings saved successfully!");
-  };
+  const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  const xp = [35, 65, 45, 90, 55, 75, 40];
 
   return (
-    <div className="min-h-screen bg-[#1e1e1e] p-5 md:p-10">
+    <div className="min-h-screen bg-white p-6 lg:p-10">
+      <div className="max-w-7xl mx-auto">
 
-      <h2 className="text-gray-400 text-sm mb-4">
-        Settings
-      </h2>
+        <h1 className="text-2xl font-bold text-gray-900">
+          Learning & Account Settings
+        </h1>
+        <p className="text-sm text-gray-500 mt-2 mb-8">
+          Customize your daily XP target, code editor preferences, and streak reminders.
+        </p>
 
-      <div className="max-w-6xl min-h-[600px] mx-auto bg-white flex flex-col md:flex-row">
+        <div className="grid grid-cols-1 xl:grid-cols-3 gap-7">
 
-        <aside className="w-full md:w-52 border-r border-gray-200 p-5 flex flex-col">
+          {/* LEFT SETTINGS */}
+          <div className="xl:col-span-2 space-y-6">
 
-          <h1 className="font-bold text-lg mb-10">
-            <span className="bg-lime-400 rounded p-1 mr-2">🟩</span>
-            CodeLeap
-          </h1>
+            <section className="border rounded-2xl p-6">
+              <h2 className="font-bold mb-5">Daily XP Goal</h2>
 
-          <div className="flex flex-col gap-2 text-sm">
-
-            {[
-              ["♧", "Learn"],
-              ["▦", "Courses"],
-              ["⚒", "Practice Lab"],
-              ["♙", "Leaderboard"],
-              ["♟", "Profile"],
-              ["⚙", "Settings"],
-            ].map(([icon, name]) => (
-              <button
-                key={name}
-                className={`text-left p-3 rounded-lg ${
-                  name === "Settings"
-                    ? "bg-lime-200 border border-lime-500 font-bold"
-                    : "hover:bg-gray-100"
-                }`}
-              >
-                {icon} &nbsp; {name}
-              </button>
-            ))}
-
-          </div>
-
-          <div className="mt-auto bg-gray-50 border rounded-xl p-3 flex items-center gap-2 mt-10">
-            <div className="avatar placeholder">
-              <div className="bg-lime-200 text-xl rounded-full w-9">
-                👨🏻
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                {[
+                  { name: "Casual", value: 20 },
+                  { name: "Regular", value: 50 },
+                  { name: "Intense", value: 100 }
+                ].map(item => (
+                  <button
+                    key={item.value}
+                    onClick={() => setGoal(item.value)}
+                    className={`text-left border rounded-xl p-4 transition ${
+                      goal === item.value
+                        ? "bg-lime-200 border-lime-400"
+                        : "hover:bg-gray-50"
+                    }`}
+                  >
+                    <h3 className="font-semibold">{item.name}</h3>
+                    <p className="text-xs text-gray-500 mt-1">
+                      {item.value} XP / day
+                    </p>
+                  </button>
+                ))}
               </div>
-            </div>
+            </section>
 
-            <div className="text-xs">
-              <p className="font-bold">Alex Rivera</p>
-              <p className="text-gray-500">Level 2 · 2,450 XP</p>
-            </div>
-          </div>
-
-        </aside>
-
-        <main className="flex-1 p-6 md:p-10">
-
-          <h2 className="text-xl font-bold">
-            Learning & Account Settings
-          </h2>
-
-          <p className="text-xs text-gray-500 mt-2 mb-8">
-            Customize your daily XP target, code editor preferences,
-            and streak reminders.
-          </p>
-
-          <div className="border rounded-2xl p-5 max-w-2xl mb-5">
-
-            <h3 className="font-bold text-sm mb-4">
-              Daily XP Goal
-            </h3>
-
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <section className="border rounded-2xl p-6">
+              <h2 className="font-bold mb-5">Preferences</h2>
 
               {[
-                { name: "Casual", xp: "20 XP / day" },
-                { name: "Regular", xp: "50 XP / day" },
-                { name: "Intense", xp: "100 XP / day" },
-              ].map((item) => (
-
-                <button
-                  key={item.name}
-                  onClick={() => setGoal(item.name)}
-                  className={`border rounded-xl p-3 text-left transition ${
-                    goal === item.name
-                      ? "bg-lime-200 border-green-600"
-                      : "bg-white hover:bg-gray-50"
+                {
+                  title: "Streak Reminder Notifications",
+                  desc: "Receive a daily reminder to maintain your learning streak.",
+                  value: reminder,
+                  change: setReminder
+                },
+                {
+                  title: "Syntax Autocomplete Hints",
+                  desc: "Show hints and suggestions while coding.",
+                  value: autocomplete,
+                  change: setAutocomplete
+                },
+                {
+                  title: "Sound Effects",
+                  desc: "Play celebratory sounds on correct answers and level-ups.",
+                  value: sound,
+                  change: setSound
+                }
+              ].map((item, i) => (
+                <div
+                  key={item.title}
+                  className={`flex items-center justify-between py-5 ${
+                    i !== 2 ? "border-b" : ""
                   }`}
                 >
-                  <p className="font-bold text-xs">
-                    {item.name}
-                  </p>
+                  <div>
+                    <h3 className="font-semibold text-sm">{item.title}</h3>
+                    <p className="text-xs text-gray-500 mt-1">
+                      {item.desc}
+                    </p>
+                  </div>
 
-                  <p className="text-[10px] text-gray-500 mt-1">
-                    {item.xp}
-                  </p>
-                </button>
-
+                  <button
+                    onClick={() => item.change(!item.value)}
+                    className={`w-12 h-6 rounded-full p-1 transition ${
+                      item.value ? "bg-emerald-400" : "bg-gray-300"
+                    }`}
+                  >
+                    <span
+                      className={`block w-4 h-4 bg-white rounded-full transition ${
+                        item.value ? "translate-x-6" : ""
+                      }`}
+                    />
+                  </button>
+                </div>
               ))}
+            </section>
 
-            </div>
-          </div>
+            <div className="flex justify-between items-center">
+              <button className="bg-red-50 text-red-600 rounded-full px-5 py-3 text-sm font-semibold hover:bg-red-100">
+                Sign Out
+              </button>
 
-          <div className="border rounded-2xl p-5 max-w-2xl">
-
-            <h3 className="font-bold text-sm mb-4">
-              Preferences
-            </h3>
-
-            <div className="flex justify-between items-center py-4 border-b">
-
-              <div>
-                <p className="font-bold text-xs">
-                  Streak Reminder Notifications
-                </p>
-
-                <p className="text-[10px] text-gray-500 mt-1">
-                  Receive a daily reminder to maintain your learning streak.
-                </p>
-              </div>
-
-              <input
-                type="checkbox"
-                className="toggle toggle-success toggle-sm"
-                checked={preferences.streak}
-                onChange={() => togglePreference("streak")}
-              />
-
-            </div>
-
-            <div className="flex justify-between items-center py-4 border-b">
-
-              <div>
-                <p className="font-bold text-xs">
-                  Syntax Autocomplete Hints
-                </p>
-
-                <p className="text-[10px] text-gray-500 mt-1">
-                  Show hints and suggestions while coding.
-                </p>
-              </div>
-
-              <input
-                type="checkbox"
-                className="toggle toggle-success toggle-sm"
-                checked={preferences.autocomplete}
-                onChange={() => togglePreference("autocomplete")}
-              />
-
-            </div>
-
-            <div className="flex justify-between items-center py-4">
-
-              <div>
-                <p className="font-bold text-xs">
-                  Sound Effects
-                </p>
-
-                <p className="text-[10px] text-gray-500 mt-1">
-                  Play celebratory sounds on correct answers and level-ups.
-                </p>
-              </div>
-
-              <input
-                type="checkbox"
-                className="toggle toggle-success toggle-sm"
-                checked={preferences.sound}
-                onChange={() => togglePreference("sound")}
-              />
-
+              <button
+                onClick={() => alert("Settings saved!")}
+                className="bg-emerald-700 text-white rounded-full px-7 py-3 text-sm font-semibold hover:bg-emerald-800"
+              >
+                Save Changes
+              </button>
             </div>
 
           </div>
 
-          <div className="max-w-2xl flex justify-between items-center mt-7">
+          {/* RIGHT LEARNING OVERVIEW */}
+          <div className="space-y-6">
 
-            <button
-              className="btn btn-sm bg-red-100 text-red-700 border-none rounded-full"
-              onClick={() => alert("Signed out!")}
-            >
-              Sign Out
-            </button>
+            <section className="bg-lime-50 border border-lime-100 rounded-2xl p-6">
+              <h2 className="font-bold text-gray-900">
+                Learning Overview
+              </h2>
+              <p className="text-xs text-gray-500 mt-1">
+                Your learning journey at a glance.
+              </p>
 
-            <button
-              className="btn btn-sm bg-green-800 hover:bg-green-900 text-white border-none rounded-full px-6"
-              onClick={saveSettings}
-            >
-              Save Changes
-            </button>
+              <div className="grid grid-cols-2 gap-3 mt-6">
+                <div className="bg-white rounded-xl p-4">
+                  <p className="text-xs text-gray-500">Total XP</p>
+                  <h3 className="text-2xl font-bold text-emerald-700 mt-1">
+                    2,450
+                  </h3>
+                </div>
+                <div className="bg-white rounded-xl p-4">
+                  <p className="text-xs text-gray-500">Current Level</p>
+                  <h3 className="text-2xl font-bold mt-1">12</h3>
+                </div>
+                <div className="bg-white rounded-xl p-4">
+                  <p className="text-xs text-gray-500">Day Streak</p>
+                  <h3 className="text-2xl font-bold mt-1">🔥 7</h3>
+                </div>
+                <div className="bg-white rounded-xl p-4">
+                  <p className="text-xs text-gray-500">Lessons</p>
+                  <h3 className="text-2xl font-bold mt-1">48</h3>
+                </div>
+              </div>
+            </section>
+
+            <section className="border rounded-2xl p-6">
+              <h2 className="font-bold">Weekly XP</h2>
+              <p className="text-xs text-gray-500 mt-1">
+                Your activity this week.
+              </p>
+
+              <div className="flex items-end justify-between gap-3 h-36 mt-6">
+                {xp.map((value, i) => (
+                  <div key={days[i]} className="flex-1 flex flex-col items-center gap-2">
+                    <div className="w-full bg-gray-100 rounded-t-lg h-28 flex items-end overflow-hidden">
+                      <div
+                        className="w-full bg-lime-400 rounded-t-lg"
+                        style={{ height: `${value}%` }}
+                      />
+                    </div>
+                    <span className="text-xs text-gray-500">
+                      {days[i]}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section className="border rounded-2xl p-6">
+              <h2 className="font-bold">Achievements 🏆</h2>
+
+              <div className="space-y-4 mt-5">
+                <div className="flex items-center gap-3">
+                  <div className="bg-yellow-100 rounded-xl p-3 text-xl">🔥</div>
+                  <div>
+                    <h3 className="text-sm font-semibold">7 Day Streak</h3>
+                    <p className="text-xs text-gray-500">Keep learning every day!</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <div className="bg-blue-100 rounded-xl p-3 text-xl">💎</div>
+                  <div>
+                    <h3 className="text-sm font-semibold">XP Collector</h3>
+                    <p className="text-xs text-gray-500">Earned 2,450 XP</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <div className="bg-purple-100 rounded-xl p-3 text-xl">🚀</div>
+                  <div>
+                    <h3 className="text-sm font-semibold">Fast Learner</h3>
+                    <p className="text-xs text-gray-500">Completed 48 lessons</p>
+                  </div>
+                </div>
+              </div>
+            </section>
 
           </div>
-
-        </main>
-
+        </div>
       </div>
     </div>
   );
 }
-
-export default Settings;
