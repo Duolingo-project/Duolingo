@@ -12,7 +12,6 @@ import Dashboard from "./pages/Dashboard";
 import PrivateRoute from "./Components/PrivateRoute";
 import Track from "./pages/Track";
 import LessonQuiz from './pages/LessonQuiz'
-import Game from './pages/Game'
 
 const App = () => {
   return (
@@ -27,7 +26,6 @@ const App = () => {
       <Route path="/Settings" element={<Settings />} />
       <Route path="/track/:title" element={<Track />} />
       <Route path='/Lessons' element={<LessonQuiz />}></Route>
-      <Route path='/game' element={<Game/>}></Route>
       <Route
         path="/lesson/:lessonId"
         element={

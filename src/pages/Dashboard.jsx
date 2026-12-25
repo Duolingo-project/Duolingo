@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { onAuthStateChanged, signOut } from 'firebase/auth';
 import { auth } from '../Firebase/Firebase';
-import Sidebar from '../Components/Saidbar';
+import Sidebar from '../Components/Saidebar';
 
 const LESSONS = [
   { id: 1, tag: 'COMPLETED', title: '1. Defining Functions', subtitle: '', xp: '+15 XP' },
