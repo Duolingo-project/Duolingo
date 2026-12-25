@@ -7,9 +7,9 @@ import Kubok from '../assets/Kubok.svg'
 const InteractiveCards = () => {
     return (
         <>
-            <div className='flex items-center justify-between flex-wrap gap-[24px]'>
+            <div className='grid grid-cols-2 gap-[24px]'>
                 {/* Card-1 */}
-                <div className='Card w-[370px] border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
+                <div className='Card w-full border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
                     <img src={CodeRasm} alt="" />
                     <p className='text-[20px] font-[700] text-[#171E12]'>
                         Interactive Code Challenges
@@ -20,7 +20,7 @@ const InteractiveCards = () => {
                     </p>
                 </div>
                 {/* Card-2 */}
-                <div className='Card w-[370px] border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
+                <div className='Card w-full border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
                     <img src={Strike} alt="" />
                     <p className='text-[20px] font-[700] text-[#171E12]'>
                         Daily Streaks & XP Leagues
@@ -31,7 +31,7 @@ const InteractiveCards = () => {
                     </p>
                 </div>
                 {/* Card-3 */}
-                <div className='Card w-[370px] h-[212px] border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
+                <div className='Card w-full border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
                     <img src={Paths} alt="" />
                     <p className='text-[20px] font-[700] text-[#171E12]'>
                         Guided Learning Paths
@@ -43,7 +43,7 @@ const InteractiveCards = () => {
                     </p>
                 </div>
                 {/* Card-4 */}
-                <div className='Card w-[370px] h-[212px] border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
+                <div className='Card w-full border-3 border-[#D5DFCE] py-[24px] px-[26px] flex items-start flex-col gap-[12px] rounded-[16px] shadow-sm shadow-[#D5DFCE] hover:-translate-y-2 transition-all duration-300 cursor-pointer active:scale-95'>
                     <img src={Kubok} alt="" />
                     <p className='text-[20px] font-[700] text-[#171E12]'>
                         Skill Badges & Milestones

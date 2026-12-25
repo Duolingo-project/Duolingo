@@ -13,7 +13,7 @@ import Footer from '../Components/Footer'
 
 const Landingpage = () => {
     return (
-        <>
+        <div className='bg-white'>
             <div className='sticky top-0 z-50 bg-white pt-[15px]'>
                 <div className="container mx-auto max-w-full w-[90%]">
                     <nav className='flex items-center justify-between'>
@@ -41,9 +41,7 @@ const Landingpage = () => {
                         </ul>
                         <div className='flex items-center gap-[12px]'>
                             <LoginBtn />
-                            <Link to="/Login">
-                                <GetStartedBtn />
-                            </Link>
+                            <GetStartedBtn />
                         </div>
                     </nav>
                 </div>
@@ -64,7 +62,7 @@ const Landingpage = () => {
                                     <li className='text-[#171E12] text-[36px] font-[700]'>
                                         Popular IT & Programming Courses
                                     </li>
-                                    <li className='text-[18px] text-[#3F4A36'>
+                                    <li className='text-[18px] text-[#3F4A36]'>
                                         Build real-world engineering skills across 10 structured tracks—from frontend
                                         markup to backend APIs and database queries.
                                     </li>
@@ -106,9 +104,9 @@ const Landingpage = () => {
                                     challenge right now.
                                 </li>
                             </ul>
-                            <button className='w-[242px] text-white font-[700] bg-[#2B6C00] px-[22px] py-[10px] rounded-[50px] shadow-md shadow-black cursor-pointer hover:shadow-lg transition-all duration-300 active:scale-95'>
+                            <Link to="/dashboard" className='w-[242px] text-center text-white font-[700] bg-[#2B6C00] px-[22px] py-[10px] rounded-[50px] shadow-md shadow-black cursor-pointer hover:shadow-lg transition-all duration-300 active:scale-95'>
                                 Open Student Dashboard
-                            </button>
+                            </Link>
                         </div>
                     </div>
                 </section>
@@ -116,7 +114,7 @@ const Landingpage = () => {
             <footer>
                 <Footer />
             </footer>
-        </>
+        </div>
     )
 }
 
