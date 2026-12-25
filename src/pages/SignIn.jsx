@@ -5,6 +5,7 @@ import { Eye, EyeOff, Lock, Mail } from "lucide-react";
 import { auth, googleProvider, githubProvider } from "../Firebase/Firebase";
 import AuthHeader from "../Components/AuthHeader";
 import Footer from "../Components/Footer";
+import SignInFooter from "../Components/SignInFooter";
 
 export default function SignIn() {
   const navigate = useNavigate();
@@ -203,7 +204,7 @@ export default function SignIn() {
         </div>
       </main>
 
-      <Footer />
+      <SignInFooter/>
     </div>
   );
 }

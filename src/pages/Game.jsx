@@ -11,7 +11,7 @@ const MISSIONS = [
     diffColor: "text-emerald-400",
     xp: 100,
     sector: "sector_01_power.js",
-    sectorLabel: "Sector 01 · Power Grid Relay",
+    sectorLabel: "Sector 01 · Power   Grid Relay",
     suspectedLine: 2,
     brief: "Repair the power output calculation so the reactor returns valid energy.",
     hint: "Fix the broken return statement so it returns base * 2;",
