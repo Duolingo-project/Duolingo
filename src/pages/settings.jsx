@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Sidebar from "../Components/Saidbar";
+import Sidebar from "../Components/Saidebar";
 
 function Settings() {
   const [goal, setGoal] = useState("Regular");

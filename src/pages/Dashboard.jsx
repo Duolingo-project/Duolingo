@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { signOut } from "firebase/auth";
 import { auth } from "../Firebase/Firebase";
-import Sidebar from "../Components/Saidbar";
+import Sidebar from "../Components/Saidebar";
 
 const weekDays = ["M", "T", "W", "T", "F", "S", "S"];
 
